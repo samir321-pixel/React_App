@@ -2,9 +2,11 @@ import React from 'react'
 import Restaurant from './component/Basic/Restaurant'
 import UseState from './component/Hooks/useState';
 import UseReducer from './component/Hooks/useReducer';
+import Todo from './component/todoReact/todo';
 const App = () => {
   // return <UseState/>;
-  return <UseReducer/>
+  // return <UseReducer/>
+  return <Todo />
 }
 
 export default App
