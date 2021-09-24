@@ -1,7 +1,8 @@
 import React from 'react'
 import Restaurant from './component/Basic/Restaurant'
+import UseState from './component/Hooks/useState';
 const App = () => {
-  return <Restaurant/>;
+  return <UseState/>;
 }
 
 export default App

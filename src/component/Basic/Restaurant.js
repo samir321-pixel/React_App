@@ -17,6 +17,10 @@ const Restaurant = () => {
     const [menuList, setMenuList]=useState(uniqueList);
 
     const filterItem = (category) => {
+        if (category=="All") {
+            setMenuData(Menu);
+            return;
+        }
         const updatedList = Menu.filter((curElem) => {
             return curElem.category == category;
         });
