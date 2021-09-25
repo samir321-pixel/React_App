@@ -7,9 +7,10 @@ const Temp = () => {
                 <div className="search">
                     <input type="search"
                         placeholder="search..."
+                        autoFocus
                         id="search"
-                        className="searchTerm">
-                    </input>
+                        className="searchTerm"
+                    />
                     <button className="searchButton" type="button">
                         Search
                     </button>
@@ -35,7 +36,34 @@ const Temp = () => {
                             Pune, India
                         </div>
                     </div>
-                    <div className="date">{new Date().toLocaleString()}</div>
+                </div>
+                <div className="date">
+                    {new Date().toLocaleString()}
+                </div>
+                {/* 4 column section */}
+                <div className="extra-temp">
+                    <div className="temp-info-minmax">
+                        <div className="two-sided-section">
+                            <p><i className={"wi wi-sunset"}></i></p>
+                            <p className="extra-info-leftside">19.19pm <br />Sunset</p>
+                        </div>
+
+                        <div className="two-sided-section">
+                            <p><i className={"wi wi-humidity"}></i></p>
+                            <p className="extra-info-leftside">19.19pm <br />Humdity</p>
+                        </div>
+                    </div>
+                    <div className="weather-extra-info">
+                    <div className="two-sided-section">
+                            <p><i className={"wi wi-rain"}></i></p>
+                            <p className="extra-info-leftside">19.19pm <br />Sunset</p>
+                        </div>
+                        <div className="two-sided-section">
+                            <p><i className={"wi wi-strong-wind"}></i></p>
+                            <p className="extra-info-leftside">19.19pm <br />Sunset</p>
+                        </div>
+                    </div>
+                    
                 </div>
             </article>
         </>
