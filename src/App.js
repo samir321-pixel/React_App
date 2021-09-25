@@ -3,10 +3,12 @@ import Restaurant from './component/Basic/Restaurant'
 import UseState from './component/Hooks/useState';
 import UseReducer from './component/Hooks/useReducer';
 import Todo from './component/todoReact/todo';
+import Temp from './component/Weather/temp';
 const App = () => {
   // return <UseState/>;
   // return <UseReducer/>
-  return <Todo />
+  // return <Todo />
+  return <Temp/>
 }
 
 export default App
